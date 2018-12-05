@@ -16,8 +16,8 @@ and check git version using - ```git --version```
 ## Commands you'll need in this project
 >First, create a Github ID, then move on.
 
-- Clone the IECSE ML Winter Project repository  
-```git clone https://github.com/ramrathi/IECSE-ML-Winter18```
+- Clone the IECSE Dev Winter Project repository  
+```git clone https://github.com/RohanSakhuja/IECSE-Dev-WinterProject18.git```
 
 - Initialize a repository in the directory(this is just for information, you won't need this for any task) 
  ```git init <Project Name>```
@@ -46,4 +46,4 @@ Note: Never push to the master branch, create your own branch and change into th
 - Pulling changes from the GitHub repository  
 ```git pull origin <branch-name>```
 
-Detailed article on Git and Github: https://medium.com/@abhishekj/an-intro-to-git-and-github-1a0e2c7e3a2f
+A detailed article on Git and Github: https://medium.com/@abhishekj/an-intro-to-git-and-github-1a0e2c7e3a2f
