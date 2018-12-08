@@ -12,8 +12,8 @@ Every Widget can be either stateful or stateless
 
 - ***Stateful Widgets:*** These are the widgets which have a state, that means they can change over time and are mutable(can change) over time. These are the widgets are rebuilt every time there's a change in the state of the widget. Example - A checkbox, changes when tapped.  
 
+You can read more about Stateful and Stateless Widgets here: [Stateful or Stateless widgets?
+](https://flutterdoc.com/stateful-or-stateless-widgets-42a132e529ed)   
+
 ![Stateless Widget](https://flutter.io/assets/get-started/ios/hello-world-fad4740be104b1bd5b78ceef49c3f1699a0dc7391f96133f9f8af3bfee929fcf.png)
 <img src="http://androidkt.com/wp-content/uploads/2017/08/Listview-With-Checkbox.png" width="350" height="689">  
-
-You can read more about Stateful and Stateless Widgets here: [Stateful or Stateless widgets?
-](https://flutterdoc.com/stateful-or-stateless-widgets-42a132e529ed)
